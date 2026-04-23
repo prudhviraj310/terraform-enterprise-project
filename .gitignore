@@ -1,0 +1,15 @@
+# Ignore the large plugin binaries
+.terraform/
+
+# Ignore the lock file (optional, but keeps things simple for now)
+.terraform.lock.hcl
+
+# IMPORTANT: Ignore your secret values
+*.tfvars
+
+# Ignore the state files (these contain your AWS metadata)
+*.tfstate
+*.tfstate.*
+
+# Ignore crash logs
+crash.log
